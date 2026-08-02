@@ -1,0 +1,4 @@
+measurement,b384_token_s,b384_sd,b512_token_s,b512_sd,change_pct
+independent_5_run,916.24,32.67,992.18,38.02,8.3
+continuous_sweep,942.86,67.42,1049.81,66.95,11.3
+

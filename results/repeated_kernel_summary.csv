@@ -1,0 +1,14 @@
+metric,unit,b384_mean,b384_sd,b512_mean,b512_sd,change
+duration,us,1004.896,54.710,1505.312,40.226,+49.8%
+sol_compute,pct,68.196,1.763,63.764,3.766,-4.432pp
+sol_memory,pct,83.899,4.602,80.298,1.633,-3.602pp
+soc_bytes,MB,63.248,3.125,93.635,0.606,+48.0%
+soc_throughput,GB/s,63.101,5.351,62.227,1.410,-1.4%
+arithmetic_intensity,FLOP/byte,153.046,7.782,137.612,0.892,-10.1%
+achieved_performance,TFLOP/s,9.636,0.538,8.564,0.230,-11.1%
+l2_hit_rate,pct,85.235,0.810,83.119,0.161,-2.116pp
+tensor_active,pct,64.503,4.044,68.404,0.661,+3.901pp
+sm_frequency,MHz,906.998,87.308,778.932,38.118,-14.1%
+grid_size,blocks,288,,384,,+33.3%
+block_size,threads,128,,128,,same
+
